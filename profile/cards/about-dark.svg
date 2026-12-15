@@ -85,7 +85,7 @@
              <rect x="0" y="0" width="102.4" height="20" rx="4" fill="#E1141A" stroke="#E1141A" stroke-width="1"/>
              <text x="8" y="14" font-size="11" font-weight="700" fill="#FFFFFF">(HEAD -&gt; main)</text>
            </g>
-          <text x="802" y="95" font-size="11.5" font-weight="700" text-anchor="end" fill="#A98F8B">Active</text>
+          <text x="802" y="95" font-size="11.5" font-weight="700" text-anchor="end" fill="#A98F8B">2026-12</text>
           <text x="98" y="116" font-size="12.5" fill="#FBF3EC">Currently building scalable full-stack applications and exploring</text>
 <text x="98" y="134" font-size="12.5" fill="#FBF3EC">AI-powered solutions.</text>
         </g>
@@ -109,7 +109,7 @@
           <rect x="58" y="230" width="12" height="12" rx="3" fill="#9A1218" stroke="#140A0B" stroke-width="2"/>
           <text x="98" y="239" font-size="12.5" font-weight="700" fill="#E1141A">* 4c13dbd</text>
           
-          <text x="802" y="239" font-size="11.5" font-weight="700" text-anchor="end" fill="#A98F8B">2026-07</text>
+          <text x="802" y="239" font-size="11.5" font-weight="700" text-anchor="end" fill="#A98F8B">2026-08</text>
           <text x="98" y="260" font-size="12.5" fill="#FBF3EC">Shipped Digital Document Authentication System and AgriDirect</text>
 <text x="98" y="278" font-size="12.5" fill="#FBF3EC">marketplace.</text>
         </g>
@@ -124,7 +124,7 @@
              <rect x="0" y="0" width="95.2" height="20" rx="4" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
              <text x="8" y="14" font-size="11" font-weight="700" fill="#A98F8B">(origin/init)</text>
            </g>
-          <text x="802" y="311" font-size="11.5" font-weight="700" text-anchor="end" fill="#A98F8B">2023</text>
+          <text x="802" y="311" font-size="11.5" font-weight="700" text-anchor="end" fill="#A98F8B">2023-07</text>
           <text x="98" y="332" font-size="12.5" fill="#FBF3EC">Started my software development journey (2023).</text>
         </g>
       
