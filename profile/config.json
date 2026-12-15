@@ -1,0 +1,177 @@
+{
+  "profile": {
+    "username": "Chanchlesh-Aharwar",
+    "githubUrl": "https://github.com/Chanchlesh-Aharwar",
+    "displayName": "AHARWAR",
+    "fullName": "Chanchlesh Aharwar",
+    "role": "Full Stack Developer | Java & Spring Boot | React | Python | Exploring AI/ML",
+    "location": "Indore, Madhya Pradesh, India",
+    "education": "Master of Computer Applications (MCA), SGSITS Indore, India.",
+    "experience": "1.5 years Frontend Developer experience at BloomX Business Solutions, working with React, UI development, Figma and responsive design.",
+    "internship": "Full Stack Developer Intern at Academicia.",
+    "avatarPath": "profile/avatar.jpg",
+    "earliestVerifiedYear": 2023,
+    "branchName": "main"
+  },
+  "aboutCommits": [
+    {
+      "message": "Currently building scalable full-stack applications and exploring AI-powered solutions.",
+      "dateSource": "latestActivity",
+      "fallbackDate": "2026",
+      "ref": "HEAD -> main"
+    },
+    {
+      "message": "Learning AI/ML, Generative AI, Python, and modern backend technologies.",
+      "dateSource": "repo:HostelOps",
+      "fallbackDate": "2026-09",
+      "ref": ""
+    },
+    {
+      "message": "Shipped Digital Document Authentication System and AgriDirect marketplace.",
+      "dateSource": "repo:Document_Auth",
+      "fallbackDate": "2026-07",
+      "ref": ""
+    },
+    {
+      "message": "Started my software development journey",
+      "appendEarliestYear": true,
+      "dateSource": "earliestYear",
+      "fallbackDate": "2023-07",
+      "ref": "origin/init"
+    }
+  ],
+  "techStack": [
+    { "name": "Java", "icon": "java" },
+    { "name": "Spring Boot", "icon": "springboot" },
+    { "name": "React", "icon": "react" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "Python", "icon": "python" },
+    { "name": "FastAPI", "icon": "fastapi" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "MySQL", "icon": "mysql" },
+    { "name": "PostgreSQL", "icon": "postgresql" },
+    { "name": "HTML5", "icon": "html5" },
+    { "name": "CSS3", "icon": "css" },
+    { "name": "Git", "icon": "git" },
+    { "name": "GitHub", "icon": "github" },
+    { "name": "Docker", "icon": "docker" },
+    { "name": "NumPy", "icon": "numpy" },
+    { "name": "Pandas", "icon": "pandas" }
+  ],
+  "projects": [
+    {
+      "id": "academicia",
+      "name": "Academicia",
+      "repo": "Document_Auth",
+      "url": "https://github.com/Chanchlesh-Aharwar/Document_Auth",
+      "description": "Full-stack document verification and digital-signature platform with QR codes and multi-level approvals.",
+      "language": "JavaScript",
+      "tags": ["React", "FastAPI", "PostgreSQL"]
+    },
+    {
+      "id": "agridirect",
+      "name": "AgriDirect",
+      "repo": "AgriDirect",
+      "url": "https://github.com/Chanchlesh-Aharwar/AgriDirect",
+      "description": "B2B agricultural marketplace connecting farmers and buyers through crop listings and competitive bidding.",
+      "language": "JavaScript",
+      "tags": ["React", "Spring Boot", "MySQL"]
+    },
+    {
+      "id": "hostelops",
+      "name": "HostelOps",
+      "repo": "HostelOps",
+      "url": "https://github.com/Chanchlesh-Aharwar/HostelOps",
+      "description": "AI-powered agentic operations manager for PG and hostel owners automating complaints and vendor quotes.",
+      "language": "Python",
+      "tags": ["React", "FastAPI", "MySQL"]
+    },
+    {
+      "id": "cip",
+      "name": "CIP",
+      "repo": "CIP",
+      "url": "https://github.com/Chanchlesh-Aharwar/CIP",
+      "description": "Content Intelligence Platform that analyzes, transforms, and manages structured AI content outputs.",
+      "language": "Python",
+      "tags": ["React", "FastAPI", "MySQL"]
+    }
+  ],
+  "socialLinks": [
+    {
+      "id": "github",
+      "label": "GitHub",
+      "handle": "@Chanchlesh-Aharwar",
+      "url": "https://github.com/Chanchlesh-Aharwar",
+      "icon": "github",
+      "showInCard": true
+    },
+    {
+      "id": "linkedin",
+      "label": "LinkedIn",
+      "handle": "in/chanchlesh-aharwar",
+      "url": "https://www.linkedin.com/in/chanchlesh-aharwar/",
+      "icon": "linkedin",
+      "showInCard": true
+    },
+    {
+      "id": "portfolio",
+      "label": "Portfolio",
+      "handle": "chanchleshaharwar.netlify.app",
+      "url": "https://chanchleshaharwar.netlify.app",
+      "icon": "portfolio",
+      "showInCard": true
+    },
+    {
+      "id": "email",
+      "label": "Email",
+      "handle": "aharwar007@gmail.com",
+      "url": "mailto:aharwar007@gmail.com",
+      "icon": "email",
+      "showInCard": true
+    },
+    {
+      "id": "instagram",
+      "label": "Instagram",
+      "handle": "@mr_lucky_02_14",
+      "url": "https://www.instagram.com/mr_lucky_02_14/",
+      "icon": "instagram",
+      "showInCard": false
+    }
+  ],
+  "colors": {
+    "light": {
+      "bg": "#FBF3EC",
+      "surface": "#F6EAE2",
+      "border": "#EAD3CC",
+      "textPrimary": "#1E0B0C",
+      "textSecondary": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"],
+      "avatarShades": ["#F1E2DD", "#F7D3CC", "#F3AEAA", "#EA7D79", "#E14445", "#BD1218", "#7A090E"]
+    },
+    "dark": {
+      "bg": "#140A0B",
+      "surface": "#1C0E10",
+      "border": "#2E1A1C",
+      "textPrimary": "#FBF3EC",
+      "textSecondary": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"],
+      "avatarShades": ["#24100F", "#420D11", "#6A1016", "#9A1218", "#CE171D", "#EE3E43", "#FF8B8E"]
+    }
+  },
+  "display": {
+    "cycleSeconds": 12,
+    "techColumns": 8,
+    "avatarGridSize": 40,
+    "avatarShades": 7,
+    "cardWidths": {
+      "full": 1280,
+      "half": 630,
+      "social": 300
+    },
+    "readmeWidths": {
+      "full": "100%",
+      "half": "49%",
+      "social": "23%"
+    }
+  }
+}

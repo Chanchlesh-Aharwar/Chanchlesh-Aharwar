@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 72" width="1280" height="72" role="img" aria-labelledby="title-dark-featured-projects-heading desc-dark-featured-projects-heading">
+  <title id="title-dark-featured-projects-heading">Featured Projects Heading</title>
+  <desc id="desc-dark-featured-projects-heading">Verified public GitHub repositories built by Chanchlesh Aharwar.</desc>
+  <style>
+    @font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 400;
+  font-display: block;
+  src: url('data:font/woff2;base64,d09GMgABAAAAAATcABAAAAAACbQAAASDAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbHhwoBmA/U1RBVF4AZBEICodwhhoLJAABNgIkAyQEIAWEPgcgDAcbogfInoNx41wilGz1/prLdk/77NvAIh6+9ns9d/eFEFVkVIFUFZFQtT+2zEIjjq8wEabCoMr/5Fk/A2WNkTNN61RJnQ7zOimYdgBeF9SJJ8jFwkf4um+S/42FRLXbJjrVAMOAw4QCwM+gq7FVEU+UoBIiiZZJN4uJNZiOJwiJRElkl/9P3gnpxSotff9Bd4MTdHVxgVpAEkK9EKjWaxFk01hugxQF7PAAgWrjcsV1/HbG5vo6YAoMGVakw8gGKCNdTNIAdrP5cQTwpgVIVLEVw9JdA8A3GMT2/xNh9D8PmR0E5NnHGEjj6Q0GJQqhUkKreIyKu9DY1IcA5w/XhkwVxs2RJAspGgECGSmKuA7SJyAVd8YRgPgBEvLCpoiel+AA0GiaeAwSIRnRqrFfhVPHogpzXf63bd985S/z5/lzEGyZEDugAa2JaXiLaogJEHfAc2q/Bjw1wydycKmsGqxNu3Rz85TJVQ1VM5Uz6ibVHEW9aWyazY2yh6JztoTTuVXRKJK3YjH0UiQC1VvRtIthSKUIeimG1JTCYbSs1pBSNAVqDLldX60l6tTyMKkmo9TEsOqoU13UOH6jXD2HIVdjRSm8iW42E8t0m6kxkGB1yhyQrqHf5kxzcVjIlDk7FO0SlpmReS21x0fELa6dS7sjYOGymgJCjBpf4AjqPBiZvzuW5UY9k5HaOIvWARo1afnz6+FLr93Y9ffuEHLyOeknvql20SK6ZAIWKiAQ+UiaEnnxKRTlx4Ve0qXWUgRBkWqrmopRLq92aYW++iXgqcumBrGM02XpZEE0whSsClG0hcoi/fuHoK6OMNYv+TX58VYG/O8kw/7bYBR6aJ5bJVuZZXQ4TK46P9jf4NIZzVotW6s7c4pJTTkz1A9FoXwCfBd03OuDHIJ2K1nJ+wRkNaH8alrtBwmFJkZwOHjqmz4kkvgpUhKQK/Qbi8c3EkazSm00ERtbXvEXkhOJvRq6vJmcuUPTslrcL1m+QqYzKgidQbYCFmJuwKTOyS4prdFpjCppcSl5KbiEnlPdaiFErL+MDPS2gGNJtEpCoZXiJRj5OLTUPKeqnVZKnXUC4FfeY74y91bCTBpau7gZrhlKhUGlJAxK62MEWzrh58XX3tFfN6c7JJJpjpsjv9yXXsPD5/Ta9OPB/Kv5v1+4jgAIpPVieuxT+acqf1fm/Au2XxzbBdh+8+zvfzlfFOeI/4JyCQS/BmpCHZSJgR6AsA1R3eSCc/Co49esJCt5mEkbr1cNBJpsVOmV8ul3yxJqXJRFUYVP/iFm6PWOmdT7ycw2bGIWZjUwy3QrZ5SblikU1Gq3FEsAZDaoVf2fapSGQzq143Sw6MNp0yzErl6zRk360Or1ofTgNOvQq0KnDp1KMOo16teG04NVr0evZp06pMOVwgkIsC2dy0mvnTBYBBqF2Ly+0PqG1TqdugzruSIc1VTmBdLZKpj6do58n2o9OrWoF9InHalfnyadegaZ8pfc1KdLLwUMplFzZ2W/oFKhZ++EbdAtdt1UgXi2cjv1cCCUvwudThg=') format('woff2');
+}
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 700;
+  font-display: block;
+  src: url('data:font/woff2;base64,d09GMgABAAAAAATUABAAAAAACYQAAAR6AAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbHhwoBmA/U1RBVEwAZBEICodshgILJAABNgIkAyQEIAWEJgcgDAcbYAdRVFEmk311YBuitkO9CC9EIy2RkrbWSO3GPuQQsZxk/BmPR0IvnwRPZFf/qnpW3QcixhcZMxIcREQmzO5+KJSzw/9v13u/xMnse0vNUl+aWekFRJVKqFKRRQnVcZX2nxBN7n6xZRwmFKjU/wDwsFvbrS9/JExcTn9M8d+VeMbRz4WtZVm6hhVIFGG0dWL+mkVdFiUcaC5Zg+4GJ+gqGgRIAAAUQUhCEMBSoF1Orz5WLxTjAbS1BdARQ5VBuY/WznSSgEqAIcs8HafXCYBuSuoAA9lqmQIv3QCFCHay8BcHNAAnKOGv5lYfplnGS8g5/iEOWqWvgRIFCEIYBTLkAhVyl8wNkRxg/i7HcpIRMuRjEFRSAEAABZCgXgcdB+gPABQwQIY8BMiQzzBAimp5QAlMjWHm5H8VrpaJg/u17o0XnrvhissJdkaQKU4yglPfWwbIAFINyFIAAO8jZE9lsOLCIxwpSbBRp6UlJUaSI/XhtMQEN9VNtmPsqIllY07F8g74BdM3xWJiVsbjbnM0il353G56iq545ja/ELfC912g1tJUnCLXWKbdtFo9kQQ8IztAnThjJRGrjukXEzeHXC15K/xNjNmcMczYTMUyyVo1XEZGw2K/8aUTuLxQrcytiBbTdxvHMFfmdUYfv/UhK+40jI5GIcqObI/lA86DcnwV301x449Gcw/Hiye6SYmSIHPdLMrEaVPf/U8nH3xaMXT3lXuPisYLY68vVdl7eirtz4FiQli0pFFoRYshzBg4LF7U7sIsQhuREm1CiEO71OJlDoPFJ3NMKGWZGr2Ui4nMs5k5wTq/Bq8L5mDKvbj0WXOs+b00Dk7viOU1TSgKZjr//3zX5OVQYZN7toV2Cr/x+V+Fp++Qobzwni0wxnBYsKRRaIiIM4yBzZFqJcD+5DgSIAXmI8THCsSAzT9TTChd02llbFRo2tR8dBP+g/BvvAmsvpsifOmSxmiMvz+DTuzqme49E+E/RPgRPwITljgtmavcOaHiiQQvxwdubPU0+hrm0i6FcJajmcj2GMxuLIXo+dHBAxF/k79hNuVRSBeiCP5yz8k6ec7BWHQLYUt3lWAxjzbhkl2lrK0lBL5c+rQq/mZV1dB2osShC2Kfl8kbY91O/YWc3VvGz1c9ur7zDAAIoI3evWlrZGpyp//hPPMJ4M3zcxcBePP66Z93aivWieYLQhAFQOAvCHVcB9GaOocc7E8kOo4ZfYwspjjN6GRkYyU2yaiPGiBAqrOEOU9w+nEGBRybMIgXAa7zMaOFAm9oJcx12tDoEO1RZYkOkIehglToTRBIIIsOEuY6nUwC9jtKoRQYISluWYIJsSwmbFUAKywohDBjERoZy8ISsmySEpImaCTFrPFjZWSFJSV045nEQ6MnBt0c6+4fmpEys5mlGxrR2Mv3aiWlbJW5inwwZ4OX6eatAOwkB8w4ZXgjgrU6tVVtIyIked1st+El9yJSsiQolKBw5/M2WjFpVVIctcG01BVrI/KwU2ubjQcQmi9L28HlbwUA') format('woff2');
+}
+    svg {
+      font-family: 'JetBrains Mono', monospace;
+    }
+    text {
+      font-family: 'JetBrains Mono', monospace;
+    }
+    
+    @keyframes barWave {
+      0%, 58% { opacity: 1; transform: scale(1); }
+      68%, 74% { opacity: 0.15; transform: scale(0.5); }
+      84%, 100% { opacity: 1; transform: scale(1); }
+    }
+    .ph-sq { transform-box: fill-box; transform-origin: center; }
+    .ph-0 { animation: barWave 12s ease-in-out 0.000s infinite; }
+.ph-1 { animation: barWave 12s ease-in-out 0.067s infinite; }
+.ph-2 { animation: barWave 12s ease-in-out 0.133s infinite; }
+.ph-3 { animation: barWave 12s ease-in-out 0.200s infinite; }
+.ph-4 { animation: barWave 12s ease-in-out 0.267s infinite; }
+.ph-5 { animation: barWave 12s ease-in-out 0.333s infinite; }
+.ph-6 { animation: barWave 12s ease-in-out 0.400s infinite; }
+.ph-7 { animation: barWave 12s ease-in-out 0.467s infinite; }
+.ph-8 { animation: barWave 12s ease-in-out 0.533s infinite; }
+.ph-9 { animation: barWave 12s ease-in-out 0.600s infinite; }
+.ph-10 { animation: barWave 12s ease-in-out 0.667s infinite; }
+.ph-11 { animation: barWave 12s ease-in-out 0.733s infinite; }
+.ph-12 { animation: barWave 12s ease-in-out 0.800s infinite; }
+.ph-13 { animation: barWave 12s ease-in-out 0.867s infinite; }
+.ph-14 { animation: barWave 12s ease-in-out 0.933s infinite; }
+.ph-15 { animation: barWave 12s ease-in-out 1.000s infinite; }
+  
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+      .anim-reset {
+        opacity: 1 !important;
+        transform: none !important;
+      }
+    }
+  </style>
+  <rect x="1" y="1" width="1278" height="70" rx="12" fill="#140A0B" stroke="#2E1A1C" stroke-width="2"/>
+  
+  <g opacity="0.65">
+    <rect x="12" y="12" width="4" height="4" rx="1" fill="#9A1218"/>
+    <rect x="18" y="12" width="4" height="4" rx="1" fill="#5A0D12"/>
+    <rect x="12" y="18" width="4" height="4" rx="1" fill="#5A0D12"/>
+    <rect x="1264" y="56" width="4" height="4" rx="1" fill="#9A1218"/>
+    <rect x="1258" y="56" width="4" height="4" rx="1" fill="#5A0D12"/>
+    <rect x="1264" y="50" width="4" height="4" rx="1" fill="#5A0D12"/>
+  </g>
+  
+    <rect x="28" y="28" width="14" height="14" rx="3" fill="#E1141A"/>
+    <text x="52" y="40" font-size="16" font-weight="700" fill="#FBF3EC" letter-spacing="1">FEATURED PROJECTS</text>
+    <text x="1240" y="32" font-size="11.5" font-weight="700" text-anchor="end" fill="#A98F8B">4 VERIFIED REPOSITORIES</text>
+    <rect class="ph-sq ph-0" x="1016" y="44" width="10" height="10" rx="2" fill="#5A0D12"/>
+<rect class="ph-sq ph-1" x="1030" y="44" width="10" height="10" rx="2" fill="#9A1218"/>
+<rect class="ph-sq ph-2" x="1044" y="44" width="10" height="10" rx="2" fill="#E1141A"/>
+<rect class="ph-sq ph-3" x="1058" y="44" width="10" height="10" rx="2" fill="#FF5A5E"/>
+<rect class="ph-sq ph-4" x="1072" y="44" width="10" height="10" rx="2" fill="#5A0D12"/>
+<rect class="ph-sq ph-5" x="1086" y="44" width="10" height="10" rx="2" fill="#9A1218"/>
+<rect class="ph-sq ph-6" x="1100" y="44" width="10" height="10" rx="2" fill="#E1141A"/>
+<rect class="ph-sq ph-7" x="1114" y="44" width="10" height="10" rx="2" fill="#FF5A5E"/>
+<rect class="ph-sq ph-8" x="1128" y="44" width="10" height="10" rx="2" fill="#5A0D12"/>
+<rect class="ph-sq ph-9" x="1142" y="44" width="10" height="10" rx="2" fill="#9A1218"/>
+<rect class="ph-sq ph-10" x="1156" y="44" width="10" height="10" rx="2" fill="#E1141A"/>
+<rect class="ph-sq ph-11" x="1170" y="44" width="10" height="10" rx="2" fill="#FF5A5E"/>
+<rect class="ph-sq ph-12" x="1184" y="44" width="10" height="10" rx="2" fill="#5A0D12"/>
+<rect class="ph-sq ph-13" x="1198" y="44" width="10" height="10" rx="2" fill="#9A1218"/>
+<rect class="ph-sq ph-14" x="1212" y="44" width="10" height="10" rx="2" fill="#E1141A"/>
+<rect class="ph-sq ph-15" x="1226" y="44" width="10" height="10" rx="2" fill="#FF5A5E"/>
+  
+  
+</svg>

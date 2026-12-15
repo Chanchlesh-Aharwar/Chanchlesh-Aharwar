@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chanchlesh Aharwar — GitHub Profile Preview</title>
+  <style>
+    :root {
+      --page-bg: #f6efe9;
+      --panel-bg: #ffffff;
+      --text: #1e0b0c;
+      --muted: #7a5e5a;
+      --border: #ead3cc;
+    }
+    body.dark-ui {
+      --page-bg: #0d0708;
+      --panel-bg: #160c0d;
+      --text: #fbf3ec;
+      --muted: #a98f8b;
+      --border: #2e1a1c;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      background: var(--page-bg);
+      color: var(--text);
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+    .toolbar {
+      max-width: 1012px;
+      margin: 0 auto 20px;
+      padding: 14px 18px;
+      background: var(--panel-bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .toolbar h1 {
+      margin: 0;
+      font-size: 14px;
+    }
+    .controls {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    button {
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 7px 12px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: transparent;
+      color: var(--text);
+      cursor: pointer;
+    }
+    button.active {
+      background: #e1141a;
+      border-color: #e1141a;
+      color: #ffffff;
+    }
+    .readme-shell {
+      max-width: 896px;
+      margin: 0 auto;
+      padding: 24px;
+      background: var(--panel-bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+    }
+    .row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+    .row img, .row object {
+      display: block;
+      height: auto;
+      max-width: 100%;
+    }
+    .w-full { width: 100%; }
+    .w-half { width: 49%; }
+    .w-social { width: 23%; }
+    @media (max-width: 680px) {
+      .w-half { width: 100%; }
+      .w-social { width: 48%; }
+    }
+    .compare-grid {
+      max-width: 1280px;
+      margin: 28px auto 0;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+    }
+    .compare-col {
+      padding: 16px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+    }
+    .compare-col.light { background: #fbf3ec; color: #1e0b0c; }
+    .compare-col.dark { background: #140a0b; color: #fbf3ec; }
+    .compare-col h2 { font-size: 13px; margin: 0 0 12px; }
+    .compare-col img { width: 100%; height: auto; display: block; margin-bottom: 10px; }
+    a { text-decoration: none; }
+    .hidden { display: none; }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <h1>GitHub Profile README Preview (896px GitHub Width + Light/Dark Comparison)</h1>
+    <div class="controls">
+      <button id="btn-light" class="active" onclick="setMode('light')">Light Theme</button>
+      <button id="btn-dark" onclick="setMode('dark')">Dark Theme</button>
+      <button id="btn-both" onclick="setMode('both')">Side-by-Side</button>
+      <button id="btn-motion" onclick="toggleMotion()">Reduced Motion: OFF</button>
+    </div>
+  </div>
+
+  <div id="readme-view" class="readme-shell"></div>
+  <div id="both-view" class="compare-grid hidden">
+    <div class="compare-col light" id="col-light"><h2>Light Theme</h2></div>
+    <div class="compare-col dark" id="col-dark"><h2>Dark Theme</h2></div>
+  </div>
+
+  <script>
+    const fullCards = ["header", "about", "tech-stack", "streak", "projects-heading", "footer"];
+    const projects = [
+      { id: "academicia", url: "https://github.com/Chanchlesh-Aharwar/Document_Auth" },
+      { id: "agridirect", url: "https://github.com/Chanchlesh-Aharwar/AgriDirect" },
+      { id: "hostelops", url: "https://github.com/Chanchlesh-Aharwar/HostelOps" },
+      { id: "cip", url: "https://github.com/Chanchlesh-Aharwar/CIP" },
+    ];
+    const socials = [
+      { id: "github", url: "https://github.com/Chanchlesh-Aharwar" },
+      { id: "linkedin", url: "https://www.linkedin.com/in/chanchlesh-aharwar/" },
+      { id: "portfolio", url: "https://chanchleshaharwar.netlify.app" },
+      { id: "email", url: "mailto:aharwar007@gmail.com" },
+    ];
+
+    let currentTheme = "light";
+    let reducedMotion = false;
+
+    function srcFor(name, theme) {
+      return `./cards/${name}-${theme}.svg`;
+    }
+
+    function renderSingle(theme) {
+      const el = document.getElementById("readme-view");
+      const rows = [
+        `<div class="row"><img class="w-full" src="${srcFor("header", theme)}" alt="Header"/></div>`,
+        `<div class="row"><img class="w-full" src="${srcFor("about", theme)}" alt="About"/></div>`,
+        `<div class="row"><img class="w-full" src="${srcFor("tech-stack", theme)}" alt="Tech Stack"/></div>`,
+        `<div class="row">
+          <img class="w-half" src="${srcFor("github-stats", theme)}" alt="GitHub Stats"/>
+          <img class="w-half" src="${srcFor("languages", theme)}" alt="Languages"/>
+        </div>`,
+        `<div class="row"><img class="w-full" src="${srcFor("streak", theme)}" alt="Streak"/></div>`,
+        `<div class="row"><img class="w-full" src="${srcFor("projects-heading", theme)}" alt="Projects"/></div>`,
+        `<div class="row">
+          ${projects.slice(0, 2).map(p => `<a class="w-half" href="${p.url}" target="_blank"><img class="w-full" src="${srcFor("project-" + p.id, theme)}" alt="${p.id}"/></a>`).join("")}
+        </div>`,
+        `<div class="row">
+          ${projects.slice(2, 4).map(p => `<a class="w-half" href="${p.url}" target="_blank"><img class="w-full" src="${srcFor("project-" + p.id, theme)}" alt="${p.id}"/></a>`).join("")}
+        </div>`,
+        `<div class="row">
+          ${socials.map(s => `<a class="w-social" href="${s.url}" target="_blank"><img class="w-full" src="${srcFor("social-" + s.id, theme)}" alt="${s.id}"/></a>`).join("")}
+        </div>`,
+        `<div class="row"><img class="w-full" src="${srcFor("footer", theme)}" alt="Footer"/></div>`,
+      ];
+      el.innerHTML = rows.join("\n");
+    }
+
+    function renderBoth() {
+      const names = [
+        "header", "about", "tech-stack", "github-stats", "languages", "streak",
+        "projects-heading",
+        ...projects.map(p => "project-" + p.id),
+        ...socials.map(s => "social-" + s.id),
+        "footer"
+      ];
+      document.getElementById("col-light").innerHTML = "<h2>Light Theme</h2>" + names.map(n => `<img src="${srcFor(n, "light")}" alt="${n} light"/>`).join("");
+      document.getElementById("col-dark").innerHTML = "<h2>Dark Theme</h2>" + names.map(n => `<img src="${srcFor(n, "dark")}" alt="${n} dark"/>`).join("");
+    }
+
+    function setMode(mode) {
+      document.getElementById("btn-light").classList.toggle("active", mode === "light");
+      document.getElementById("btn-dark").classList.toggle("active", mode === "dark");
+      document.getElementById("btn-both").classList.toggle("active", mode === "both");
+      document.body.classList.toggle("dark-ui", mode === "dark");
+
+      const readmeView = document.getElementById("readme-view");
+      const bothView = document.getElementById("both-view");
+      if (mode === "both") {
+        readmeView.classList.add("hidden");
+        bothView.classList.remove("hidden");
+        renderBoth();
+      } else {
+        currentTheme = mode;
+        bothView.classList.add("hidden");
+        readmeView.classList.remove("hidden");
+        renderSingle(mode);
+      }
+    }
+
+    function toggleMotion() {
+      reducedMotion = !reducedMotion;
+      const btn = document.getElementById("btn-motion");
+      btn.textContent = `Reduced Motion: ${reducedMotion ? "ON" : "OFF"}`;
+      btn.classList.toggle("active", reducedMotion);
+      // Note: CSS prefers-reduced-motion inside <img> SVGs follows OS/browser DevTools emulation;
+      // inline alert explains how to verify in DevTools if toggled here.
+      if (reducedMotion) {
+        alert("Browser DevTools -> Rendering -> Emulate CSS media feature prefers-reduced-motion: reduce tests the SVG @media rule inside <img> tags.");
+      }
+    }
+
+    renderSingle("light");
+  </script>
+</body>
+</html>
